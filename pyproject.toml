@@ -27,3 +27,5 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "-ra --strict-markers --color=yes"
+pythonpath = ["src"]
